@@ -6,7 +6,7 @@
 2. `03_check_loader.py`: actual PyTorch train/validation loading, class mapping, batch shapes, deterministic validation and reproducible seed checks; writes Output/Validation/loader_check.json. Does not score the test set.
 3. `test_data_setup.py`: four meaningful negative-path tests: changed freeze, prohibited validation augmentation, misspelled split, and accidental original-manifest use.
 
-`bird_dataset.py` is imported by the loader check and the ResNet-18 training and evaluation scripts; do not run it on its own. `requirements.txt` includes the original EDA dependencies plus scipy, torch, and torchvision for analysis setup. 
+`bird_dataset.py` is imported by the loader check and the ResNet-18 training and evaluation scripts; do not run it on its own. `requirements.txt` includes the original EDA dependencies plus scipy, torch (pinned to 2.15.0), and torchvision (pinned to 0.29.2) for analysis and modeling. 
 
 `build_dataset.py` and `01_bird_eda.ipynb` are the existing source-collection and original-sample EDA scripts. The notebook reads the original 482-image manifest and should be described as establishment EDA. Source rebuilding can recover failed downloads and change the collection; routine preparation uses the saved source manifest instead.
 
