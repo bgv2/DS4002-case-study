@@ -3,6 +3,7 @@
 This repository contains the data, code, and outputs for Group SLMB's first DS 4002 project. The project tests whether the semantic match between a contestant's occupational profile and the clues on a Jeopardy! board can help predict the game's winner.
 
 **Case Study Author:** Bhargav Garre
+
 **Course:** DS 4002, Section 002
 
 ## Repository Contents
